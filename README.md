@@ -14,7 +14,7 @@ Building things with code, data and AI. Sometimes they even work.
 
 ## A little about me 🚀
 
-🍷 **Repo sommelier.** Four years of signing NDAs left me with no portfolio, so I built my own repository cellar: carefully selected, aged with curiosity, and sorted by category. Browse the collection in my GitHub stars.
+🍷 **Repository sommelier.** Four years of signing NDAs left me with no portfolio, so I built my own repository cellar: carefully selected, aged with curiosity, and sorted by category. Browse the collection in my GitHub stars.
 
 Part-time group therapist for CTOs and people in suits. Every now and then I ship some tooling, mess around with ML, and turn questionable ideas into actual products.
 
