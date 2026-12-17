@@ -6,7 +6,7 @@ Building things with code, data and AI. Sometimes they even work.
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=3000&pause=1200&color=36BCF7&center=true&vCenter=true&width=500&lines=Training+models.;Building+products.;Occasionally+shipping+useful+things." alt="Typing SVG" />
 
-[**Founder of Houdini Exe, I guess. No VC money—we're a Tech Provider, not a Startup.**](https://houdini-exe.cloud/)
+[Let's just say I'm Houdini Exe's founder, but I don't ask VCs for money because we're a Tech Provider, not a Startup.](https://houdini-exe.cloud/)
 
 </div>
 
